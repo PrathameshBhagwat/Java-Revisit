@@ -1,4 +1,4 @@
-package Collections.Arraylist;
+package Collections;
 
 import java.util.ArrayList;
 import java.util.Collections;

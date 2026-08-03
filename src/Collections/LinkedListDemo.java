@@ -1,4 +1,4 @@
-package Collections.LinkedList;
+package Collections;
 import java.util.LinkedList;
 
 public class LinkedListDemo {
